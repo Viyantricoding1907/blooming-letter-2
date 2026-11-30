@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blooming Letter 🌷</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <header class="header">
+      <p class="eyebrow">A LITTLE GIFT FOR YOU</p>
+      <h1>Blooming Letter <span>🌷</span></h1>
+      <p class="subtitle">Sebuah buket bunga dan surat kecil yang dibuat khusus untuk seseorang.</p>
+    </header>
+
+    <section class="form-box" id="formBox">
+      <h2>Buat surat istimewamu</h2>
+
+      <label for="sender">Dari siapa?</label>
+      <input type="text" id="sender" placeholder="Nama pengirim">
+
+      <label for="receiver">Untuk siapa?</label>
+      <input type="text" id="receiver" placeholder="Nama penerima">
+
+      <label for="message">Isi surat</label>
+      <textarea id="message" rows="5" placeholder="Tuliskan pesanmu di sini..."></textarea>
+
+      <h3 class="choice-title">Pilih warna buketmu</h3>
+      <p class="choice-description">Pilih rangkaian bunga yang paling kamu suka.</p>
+
+      <div class="bouquet-options">
+        <button class="bouquet-option active" type="button" data-color="pink">
+          <img src="https://superbloomish.com/cdn/shop/files/Poppy_Love.jpg?v=1743520651" alt="Buket pink">
+          <span>Pink</span>
+        </button>
+
+        <button class="bouquet-option" type="button" data-color="red">
+          <img src="https://artflora.ru/sites/default/files/08c2b077cd3c1afc589bb35fe3c3863a.jpg" alt="Buket merah">
+          <span>Merah</span>
+        </button>
+
+        <button class="bouquet-option" type="button" data-color="white">
+          <img src="https://immanuelflorist.com/cdn/shop/files/monochromatic-white-bouquet-844788.webp?v=1727171834&width=1920" alt="Buket putih">
+          <span>Putih</span>
+        </button>
+
+        <button class="bouquet-option" type="button" data-color="yellow">
+          <img src="https://jm.com.sg/cdn/shop/files/Blair_2.png?v=1755246244&width=1214" alt="Buket kuning">
+          <span>Kuning</span>
+        </button>
+      </div>
+
+      <button id="createBtn" class="primary-btn" type="button">
+        Buat Buket & Surat ✨
+      </button>
+      <p id="formStatus" class="form-status" aria-live="polite"></p>
+    </section>
+
+    <section class="gift-area" id="giftArea">
+      <p class="surprise-text">A little surprise for you...</p>
+
+      <div class="bouquet-stage">
+        <div class="sparkle sparkle-one">✦</div>
+        <div class="sparkle sparkle-two">✧</div>
+        <div class="sparkle sparkle-three">✦</div>
+
+        <img id="bouquetImage" class="bouquet-image"
+          src="https://superbloomish.com/cdn/shop/files/Poppy_Love.jpg?v=1743520651"
+          alt="Buket bunga pilihan">
+
+        <p class="flower-caption" id="flowerCaption">A bouquet made with love ♡</p>
+      </div>
+
+      <div class="envelope-area">
+        <p class="envelope-hint" id="openText">Klik amplop untuk membuka surat</p>
+
+        <div class="envelope" id="envelope" role="button" tabindex="0"
+          aria-label="Buka atau tutup surat" aria-expanded="false">
+          <div class="envelope-back"></div>
+          <div class="letter" id="letter">
+            <p class="letter-small">A special letter for</p>
+            <h2 id="letterReceiver">Nama penerima</h2>
+            <div class="letter-divider">♡</div>
+            <p id="letterMessage" class="letter-message"></p>
+            <p class="letter-signature">With love,</p>
+            <p id="letterSender" class="letter-sender"></p>
+          </div>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+          <div class="envelope-heart">♥</div>
+        </div>
+      </div>
+
+      <div class="share-area">
+        <button id="copyBtn" class="secondary-btn" type="button">Salin link</button>
+        <button id="whatsappBtn" class="whatsapp-btn" type="button">Bagikan WhatsApp</button>
+        <button id="resetBtn" class="reset-btn" type="button">Buat surat baru</button>
+        <p id="status" class="share-status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <footer>
+      Made with love ♡ Blooming Letter by.viyantri gea
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
