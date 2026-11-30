@@ -24,7 +24,7 @@ const statusText = document.getElementById("status");
 
 const bouquets = {
   pink: {
-    image: "https://superbloomish.com/cdn/shop/files/Poppy_Love.jpg?v=1743520651",
+    image: "https://images.pexels.com/photos/28882160/pexels-photo-28882160.jpeg",
     caption: "A soft pink bouquet, made with love ♡"
   },
   red: {
